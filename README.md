@@ -28,6 +28,8 @@
 2. **Build your bank.** The release contains the plugins only. Use [Miku Bank Maker](https://github.com/jinnyday0719/op1miku-bank-maker#quick-start) with your own Hatsune Miku V4X VoiceDB to create `MIKU.SCB`.
 3. **Transfer the bank.** On the OP-1, press **Shift + COM**, then **T3** for disk mode. Copy `MIKU.SCB` to the top level of the OP-1 drive. Miku TX picks it up automatically. Wait for **miku ready** on the OP-1, then eject the drive from your computer and leave disk mode. [Watch the bank transfer guide on YouTube](https://youtu.be/YSkMgThb3Fc)
 
+**Replacing a bank.** Build the new `MIKU.SCB` and repeat step 3. After leaving disk mode, load Miku again in the synth slot or turn the OP-1 off and back on to use the new bank.
+
 ## Playing
 
 Select **Miku** in a synth slot, wait for the bank to load, then play a key. The preset determines which syllable you hear.
@@ -40,6 +42,8 @@ Select **Miku** in a synth slot, wait for the bank to load, then play a key. The
 | Random | Each new keypress picks a syllable at random from the preset. |
 
 The presets, voices and pitch ranges available depend on your bank.
+
+**Pitch ranges.** In a C4+C5 preset, the keyboard starts in the C4 range. Use the OP-1 octave keys to go up one octave for C5 and back down for C4. If a preset contains only C4 or only C5, that range is available at the default octave.
 
 ## Controls
 
