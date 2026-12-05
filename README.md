@@ -14,3 +14,5 @@
   Play the same syllable at different pitches,<br>
   or let each keypress sing the next syllable in a sequence.
 </p>
+
+<p align="center">A synth plugin by <a href="https://github.com/jinnyday0719">jinnyday0719</a>.</p>
