@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="media/miku.png" width="128" alt="op1miku">
+  <img src="media/miku-op1.svg" width="128" alt="op1miku">
 </p>
 
 <p align="center">
