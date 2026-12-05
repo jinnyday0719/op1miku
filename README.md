@@ -8,7 +8,9 @@
   <a href="NOTICE"><img src="https://img.shields.io/badge/license-GPL--3.0--or--later-blue?style=flat-square" alt="GPL-3.0-or-later with OP-1 firmware permission"></a>
 </p>
 
+<h3 align="center">op1miku is a vocal synth for the original OP-1.</h3>
+
 <p align="center">
-  <strong>op1miku</strong> is a vocal synth for the original OP-1.<br>
-  Play the same syllable at different pitches, or let each keypress sing the next syllable in a sequence.
+  Play the same syllable at different pitches,<br>
+  or let each keypress sing the next syllable in a sequence.
 </p>
