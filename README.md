@@ -18,6 +18,6 @@
 <p align="center">A synth plugin by <a href="https://github.com/jinnyday0719">jinnyday0719</a>.</p>
 
 <p align="center">
-  <a href="https://youtu.be/wBHPhQfT75M"><img src="https://i.ytimg.com/vi/wBHPhQfT75M/maxresdefault.jpg" width="480" alt="Watch the op1miku demo on YouTube"></a><br>
+  <a href="https://youtu.be/wBHPhQfT75M"><img src="media/demo-4k.jpg" width="720" alt="Watch the op1miku demo on YouTube"></a><br>
   <a href="https://youtu.be/wBHPhQfT75M">Watch the demo on YouTube</a>
 </p>
