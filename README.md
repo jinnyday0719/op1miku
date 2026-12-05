@@ -7,3 +7,5 @@
   <img src="https://img.shields.io/badge/tested%20on-OP--1%20R246%20%C2%B7%20Hundekraft%203.3.1-16877c?style=flat-square" alt="Tested on original OP-1 R246 with Hundekraft 3.3.1">
   <a href="NOTICE"><img src="https://img.shields.io/badge/license-GPL--3.0--or--later-blue?style=flat-square" alt="GPL-3.0-or-later with OP-1 firmware permission"></a>
 </p>
+
+**op1miku** is a vocal synth for the original OP-1. Play the same syllable at different pitches, or let each keypress sing the next syllable in a sequence.
