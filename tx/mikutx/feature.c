@@ -214,7 +214,7 @@ static void scan_inbox(void)
     default:
         return;
     }
-    if (source.remaining < BUNDLE_HEADER_BYTES || source.remaining > 40000000u || !mk_disk_read(&source, buffer, BUNDLE_HEADER_BYTES)) {
+    if (source.remaining < BUNDLE_HEADER_BYTES || !mk_disk_read(&source, buffer, BUNDLE_HEADER_BYTES)) {
         retry("miku file invalid");
         return;
     }

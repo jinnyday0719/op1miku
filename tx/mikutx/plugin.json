@@ -2,7 +2,7 @@
   "name": "mikutx",
   "kind": "feature",
   "symbol": "FEATURE_mikutx",
-  "version": "1.5.2",
+  "version": "1.6.0",
   "sources": [
     "feature.c",
     "fat.c",

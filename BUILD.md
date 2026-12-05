@@ -1,4 +1,4 @@
-# Building Miku and MikuTX 1.5.2
+# Building Miku and MikuTX 1.6.0
 
 Use Python 3.11 on Windows, the [Hundekraft 3.3.1 SDK](https://raw.githubusercontent.com/Hundekraft/op1-workshop/1b655eb67350d55e51e36eeea31e6cdfc8a00c26/source/hundekraft-3.3.1-source.tar.gz) and the [Sysprogs bfin-elf GCC 4.6.3 toolchain](https://gnutoolchains.com/download/) with binutils 2.22.
 
@@ -12,7 +12,7 @@ python -X utf8 source/build_plugin.py --tx
 Get-FileHash plugins/*.knl -Algorithm SHA256
 ```
 
-| Output | SHA-256 for v1.5.2 |
+| Output | SHA-256 for v1.6.0 |
 | --- | --- |
-| miku.knl | bb20a219870e7ccf9984103d2a660fb611129144b3569e6de96756aeaf941557 |
-| mikutx.knl | 2bd42470d2b4c96defe37770bc05e5972f332a0e0e7b75caab9a8f2b52906d30 |
+| miku.knl | f83da67eebda2ef07fbd81dcfe35f83cf5acdd1ddd872e257922dda8a30e99cb |
+| mikutx.knl | 6e251483148d9def44e90d13617c8e1f7b2a8154e6539579c759c2931ae963b8 |
