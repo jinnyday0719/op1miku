@@ -1,0 +1,43 @@
+{
+  "name": "miku",
+  "kind": "synth",
+  "symbol": "ENGINE_miku",
+  "sources": [
+    "bank/live_bank.c",
+    "bank/prepared_bank.c",
+    "bank/catalog140.c",
+    "bank/auto_arena.c",
+    "bank/shared_bank.c",
+    "voice/live_voice.c",
+    "plugin/instrument.c",
+    "screen/miku.c",
+    "plugin/freestanding.c"
+  ],
+  "include_dirs": [
+    "bank",
+    "voice",
+    "schedule",
+    "plugin"
+  ],
+  "defaults": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "cflags": [
+    "-O3",
+    "-fno-tree-loop-distribute-patterns",
+    "-DMIKU_R246_HUNDEKRAFT_331"
+  ],
+  "own_envelope": true,
+  "screen": {
+    "svg": "screen/placeholder.svg",
+    "symbol": "SCREEN_miku"
+  },
+  "engine_input": true,
+  "service": true,
+  "loadable": true,
+  "claims": [],
+  "version": "1.5.2"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "mikutx",
+  "kind": "feature",
+  "symbol": "FEATURE_mikutx",
+  "version": "1.5.2",
+  "sources": [
+    "feature.c",
+    "fat.c",
+    "freestanding.c"
+  ],
+  "loadable": true,
+  "claims": [],
+  "cflags": [
+    "-Os",
+    "-fno-tree-loop-distribute-patterns"
+  ]
+}
