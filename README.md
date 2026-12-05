@@ -47,7 +47,7 @@ On the synth page (**T1**), use the four knobs to adjust the sound or change the
 
 | Knob | Turn | Press |
 | --- | --- | --- |
-| Blue | Select a preset. With the portrait picker open, switch portraits. | Open or close the portrait picker. |
-| Green | Select a voice supported by the current preset. | Return to the preset's first supported voice. |
-| White | Adjust tremolo. | Turn tremolo off. |
-| Orange | Adjust pitch bend. | Return to the original pitch. |
+| 🔵 | Select a preset. With the portrait picker open, switch portraits. | Open or close the portrait picker. |
+| 🟢 | Select a voice supported by the current preset. | Return to the preset's first supported voice. |
+| ⚪ | Adjust tremolo. | Turn tremolo off. |
+| 🟠 | Adjust pitch bend. | Return to the original pitch. |
