@@ -1,0 +1,9 @@
+<p align="center">
+  <img src="media/miku.png" width="128" alt="op1miku">
+</p>
+
+<p align="center">
+  <a href="https://github.com/jinnyday0719/op1miku/releases/latest"><img src="https://img.shields.io/github/v/release/jinnyday0719/op1miku?label=release&amp;style=flat-square" alt="Latest release"></a>
+  <img src="https://img.shields.io/badge/tested%20on-OP--1%20R246%20%C2%B7%20Hundekraft%203.3.1-16877c?style=flat-square" alt="Tested on original OP-1 R246 with Hundekraft 3.3.1">
+  <a href="NOTICE"><img src="https://img.shields.io/badge/license-GPL--3.0--or--later-blue?style=flat-square" alt="GPL-3.0-or-later with OP-1 firmware permission"></a>
+</p>
