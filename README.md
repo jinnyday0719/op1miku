@@ -46,7 +46,7 @@ The presets, voices and pitch ranges available depend on your bank.
 On the synth page (**T1**), use the four knobs to adjust the sound or change the portrait.
 
 | Knob | Turn | Press |
-| --- | --- | --- |
+| :---: | --- | --- |
 | 🔵 | Select a preset. With the portrait picker open, switch portraits. | Open or close the portrait picker. |
 | 🟢 | Select a voice supported by the current preset. | Return to the preset's first supported voice. |
 | ⚪ | Adjust tremolo. | Turn tremolo off. |
