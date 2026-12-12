@@ -28,6 +28,8 @@
 2. **Build your bank.** The release contains the plugins only. Use [Miku Bank Maker](https://github.com/jinnyday0719/op1miku-bank-maker#quick-start) with your own Hatsune Miku V4X VoiceDB to create `MIKU.SCB`.
 3. **Transfer the bank.** On the OP-1, press **Shift + COM**, then **T3** for disk mode. Copy `MIKU.SCB` to the top level of the OP-1 drive. Miku TX picks it up automatically. Wait for **miku ready** on the OP-1, then eject the drive from your computer and leave disk mode. [Watch the bank transfer guide on YouTube](https://youtu.be/YSkMgThb3Fc)
 
+**Upgrading from 1.6.0.** Update only `miku.knl`. Miku TX 1.6.0 and existing banks still work. To add か (ka), て (te), と (to) or め (me) in the Dark voice, build a new bank with Miku Bank Maker 1.0.1.
+
 **Replacing a bank.** Build the new `MIKU.SCB` and repeat step 3. After leaving disk mode, load Miku again in the synth slot or turn the OP-1 off and back on to use the new bank.
 
 ## Playing

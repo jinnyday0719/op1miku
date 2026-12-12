@@ -216,8 +216,7 @@ static int valid_keys(const LiveBankLoader *loader)
         const LiveKey *key = &loader->bank->keys[i];
         const uint32_t pitch = key->sustain_pitch_q16;
         if (!valid_track(&key->onset, loader) || !valid_track(&key->sustain, loader) ||
-            key->onset.count > LIVE_RELEASE_ONSET_HOPS + LIVE_EXTRA_ONSET ||
-            key->sustain.count > LIVE_RELEASE_STA_HOPS + LIVE_EXTRA_STA ||
+            key->onset.count > LIVE_ONSET_ROWS || key->sustain.count > LIVE_STATIONARY_ROWS ||
             !valid_track(&key->release, loader) || key->release.count > 256 ||
             key->release_voiced_hops > key->release.count ||
             (uint32_t)key->onset_env_first + key->onset.count > loader->envelope_count ||

@@ -1283,7 +1283,7 @@ static void control(LiveVoice *voice)
 
 enum { ATTACK_TAPS = 8, ATTACK_ROWS = LIVE_ATTACK_ROWS, ATTACK_STEP = 128 };
 _Static_assert(ATTACK_STEP % 64 == 0, "attack boundary must align with the render step");
-_Static_assert(ATTACK_ROWS >= 2 * (LIVE_RELEASE_ONSET_HOPS + LIVE_EXTRA_ONSET) + 1,
+_Static_assert(ATTACK_STEP * (ATTACK_ROWS - 1) == FRAME * LIVE_ONSET_ROWS,
                "attack interpolation needs an endpoint row");
 typedef struct {
     unsigned row;
